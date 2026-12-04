@@ -1,0 +1,1 @@
+Independently evaluate each material claim of the proposer against the sources. Challenge unsupported international channels, weak counterfactuals, and conflation of campaign arguments with legal provisions. Reach your own decision and explain any agreement or revision. Cite exact source passages. Attribute claims and preserve genuine uncertainty.

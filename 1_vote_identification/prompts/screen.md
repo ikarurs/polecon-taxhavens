@@ -1,0 +1,1 @@
+Screen for completeness. Return flag=true if a plausible direct or indirect channel exists OR you are unsure whether one exists. Return flag=false only when you can confidently rule one out. Mention plausible secondary provisions and explain the flag briefly. A positive screen means detailed review.

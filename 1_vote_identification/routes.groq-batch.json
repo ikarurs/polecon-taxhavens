@@ -1,0 +1,32 @@
+{
+  "screen": {
+    "provider": "groq",
+    "mode": "batch",
+    "model": "openai/gpt-oss-20b",
+    "input_rate": 0.085,
+    "output_rate": 0.18,
+    "rate_date": "2026-12-03",
+    "packet_chars": 240000,
+    "output_limit": 1200
+  },
+  "propose": {
+    "provider": "groq",
+    "mode": "batch",
+    "model": "openai/gpt-oss-20b",
+    "input_rate": 0.085,
+    "output_rate": 0.18,
+    "rate_date": "2026-12-03",
+    "packet_chars": 240000,
+    "output_limit": 3500
+  },
+  "judge": {
+    "provider": "groq",
+    "mode": "batch",
+    "model": "openai/gpt-oss-120b",
+    "input_rate": 0.075,
+    "output_rate": 0.3,
+    "rate_date": "2026-12-03",
+    "packet_chars": 240000,
+    "output_limit": 4000
+  }
+}

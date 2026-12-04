@@ -1,0 +1,1 @@
+Extract exact passages relevant to the codebook from this source segment, including contrary evidence, safeguards and fallback scenarios. Include the core provision if present. Use the supplied source ID and preserve original wording. Return an empty list when no relevant passage occurs.
