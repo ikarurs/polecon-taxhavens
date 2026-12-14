@@ -1,0 +1,37 @@
+# Exploratory article-body search. One of these case-sensitive phrases suffices.
+# No source or document-type filter: the result includes more than newspapers.
+query:
+  dates:
+    - from: '2010-01-01'
+      to: '2026-12-14'
+  languages:
+    - de
+    - fr
+    - it
+  content:
+    OR:
+      - Steuerparadies
+      - Steuerparadiese
+      - Steueroase
+      - Steueroasen
+      - paradis fiscal
+      - paradis fiscaux
+      - paradiso fiscale
+      - paradisi fiscali
+result:
+  format: TSV
+  maxResults: 100000
+  columns:
+    - id
+    - content_id
+    - pubtime
+    - medium_code
+    - medium_name
+    - language
+    - doctype
+    - rubric
+    - regional
+    - head
+    - subhead
+    - content
+version: 1.2

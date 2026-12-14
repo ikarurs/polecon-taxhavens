@@ -4,6 +4,10 @@ This repository contains the analysis code for a study of domestic support for S
 
 Start with the [vote identification protocol](1_vote_identification/README.md). The six numbered scripts prepare federal ballots, screen for plausible relevance, propose and judge classifications, compare them with historical decisions, and publish a versioned vote register.
 
+For newspaper discussion, use the
+[Swissdox acquisition protocol](3_newspapers/README.md). Restricted article
+texts are downloaded outside this project and Dropbox.
+
 ## Running locally
 
 From the repository root, install the shared Python environment and run the offline pipeline tests with synthetic ballots.
